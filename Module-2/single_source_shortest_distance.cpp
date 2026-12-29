@@ -6,6 +6,7 @@ using namespace std;
 vector<int> adj_list[1000];
 bool visited[1000];
 int level[1000];
+int parent_arr[1000];
 
 void bfs(int source)
 {
@@ -55,11 +56,6 @@ int main()
     cin >> source >> destination;
 
     bfs(source);
-
-    // for (int i = 0; i < n; i++)
-    // {
-    //     cout << i << " -> " << level[i] << endl;
-    // }
     cout << level[destination];
 
     return 0;
